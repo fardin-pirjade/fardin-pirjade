@@ -32,6 +32,8 @@ I've worked across **healthcare, industrial, robotics and consumer products**, a
 
 <p align="center"><img src="./assets/block-diagram.svg" width="100%" alt="Sense: IMUs, EMG, microphones, gas sensors. Process: ESP32, STM32, Arduino, Raspberry Pi. Actuate: DC, stepper, servo and BLDC motors."/></p>
 
+<p align="center"><img src="./assets/stackup.svg" width="100%" alt="PCB stack-up: a 4-layer board separates into signal, ground, power and signal layers while vias show which layers they connect"/></p>
+
 ### 4 · Projects
 
 <table>

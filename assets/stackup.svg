@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="PCB stack-up: a 4-layer board separates into signal, ground, power and signal layers while vias show which layers they connect">
+<style>.s{font-family:-apple-system, "Segoe UI", Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}.ly0{animation:ly0 10s ease-in-out infinite}@keyframes ly0{0%,12%{transform:translateY(0)}28%,72%{transform:translateY(-93.0px)}86%,100%{transform:translateY(0)}}.ly1{animation:ly1 10s ease-in-out infinite}@keyframes ly1{0%,12%{transform:translateY(0)}28%,72%{transform:translateY(-31.0px)}86%,100%{transform:translateY(0)}}.ly2{animation:ly2 10s ease-in-out infinite}@keyframes ly2{0%,12%{transform:translateY(0)}28%,72%{transform:translateY(31.0px)}86%,100%{transform:translateY(0)}}.ly3{animation:ly3 10s ease-in-out infinite}@keyframes ly3{0%,12%{transform:translateY(0)}28%,72%{transform:translateY(93.0px)}86%,100%{transform:translateY(0)}}.vb{transform-box:fill-box;transform-origin:center top;opacity:0}@keyframes vb{0%,12%{transform:translateY(0) scaleY(1);opacity:0}24%{opacity:1}28%,72%{transform:translateY(-93.0px) scaleY(5.429);opacity:1}76%{opacity:0}86%,100%{transform:translateY(0) scaleY(1);opacity:0}}.lab{opacity:0;animation:lab 10s linear infinite}@keyframes lab{0%,22%{opacity:0}28%,72%{opacity:1}76%,100%{opacity:0}}.g0{animation:g0 10s linear infinite}@keyframes g0{0%,31.5%{fill:#8a6d4b}32%,43%{fill:#fff1c9}44%,100%{fill:#8a6d4b}}.r0{opacity:0;animation:r0 10s linear infinite}@keyframes r0{0%,31.5%{opacity:0}32%,43%{opacity:1}44%,100%{opacity:0}}.g1{animation:g1 10s linear infinite}@keyframes g1{0%,43.5%{fill:#8a6d4b}44%,55%{fill:#fff1c9}56%,100%{fill:#8a6d4b}}.r1{opacity:0;animation:r1 10s linear infinite}@keyframes r1{0%,43.5%{opacity:0}44%,55%{opacity:1}56%,100%{opacity:0}}.g2{animation:g2 10s linear infinite}@keyframes g2{0%,55.5%{fill:#8a6d4b}56%,67%{fill:#fff1c9}68%,100%{fill:#8a6d4b}}.r2{opacity:0;animation:r2 10s linear infinite}@keyframes r2{0%,55.5%{opacity:0}56%,67%{opacity:1}68%,100%{opacity:0}}.row0{opacity:0;animation:row0 10s linear infinite}@keyframes row0{0%{opacity:0}31.5%{opacity:0}32%,43%{opacity:1}44%{opacity:0}43.5%{opacity:0}44%,55%{opacity:1}56%{opacity:0}55.5%{opacity:0}56%,67%{opacity:1}68%{opacity:0}100%{opacity:0}}.row1{opacity:0;animation:row1 10s linear infinite}@keyframes row1{0%{opacity:0}43.5%{opacity:0}44%,55%{opacity:1}56%{opacity:0}100%{opacity:0}}.row2{opacity:0;animation:row2 10s linear infinite}@keyframes row2{0%{opacity:0}55.5%{opacity:0}56%,67%{opacity:1}68%{opacity:0}100%{opacity:0}}.row3{opacity:0;animation:row3 10s linear infinite}@keyframes row3{0%{opacity:0}31.5%{opacity:0}32%,43%{opacity:1}44%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="418" rx="12" fill="#141c2b" stroke="#2e3d58" stroke-width="2"/>
+<text x="30" y="34" class="s" font-size="15" font-weight="700" fill="#7cc4ff" letter-spacing="1">PCB STACK-UP · MULTI-LAYER DESIGN</text>
+<text x="1170" y="34" text-anchor="end" class="s" font-size="13" fill="#9aa7b8">Typical 4-layer board, exploded</text>
+<g class="ly3">
+<path d="M215 264 H593.4 L733.4 198 V203 L593.4 269 H215Z" fill="#0f2a1e" stroke="#2c5a43"/>
+<g transform="translate(215,264) matrix(0.88,0,0.7000,-0.3300,0,0)"><rect width="430" height="200" fill="#16362a" fill-opacity=".92" stroke="#58a6ff" stroke-opacity=".7" stroke-width="1.5"/><path d="M118 140 H210 L245 175 H410" fill="none" stroke="#58a6ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 30 H200 L230 60 H330" fill="none" stroke="#58a6ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M305 42 V20 H400" fill="none" stroke="#58a6ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="118" cy="140" r="6" fill="#58a6ff"/><circle class="r0" cx="118" cy="140" r="13" fill="none" stroke="#fff1c9" stroke-width="3"/></g>
+<g class="lab"><line x1="207" y1="258" x2="189" y2="258" stroke="#58a6ff" stroke-width="2"/><text x="183" y="262" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#58a6ff">L4 · Bottom signal</text></g>
+</g>
+<g class="ly2">
+<path d="M215 250 H593.4 L733.4 184 V189 L593.4 255 H215Z" fill="#0f2a1e" stroke="#2c5a43"/>
+<g transform="translate(215,250) matrix(0.88,0,0.7000,-0.3300,0,0)"><rect width="430" height="200" fill="#16362a" fill-opacity=".92" stroke="#e3b341" stroke-opacity=".7" stroke-width="1.5"/><rect x="6" y="6" width="200" height="188" rx="4" fill="#e3b341" fill-opacity=".40"/><rect x="218" y="6" width="206" height="188" rx="4" fill="#e3b341" fill-opacity=".25"/><text x="100" y="110" text-anchor="middle" class="m" font-size="26" font-weight="700" fill="#e3b341" fill-opacity=".9" transform="scale(1,-1) translate(0,-215)">3V3</text><text x="330" y="110" text-anchor="middle" class="m" font-size="26" font-weight="700" fill="#e3b341" fill-opacity=".9" transform="scale(1,-1) translate(0,-215)">5V</text><circle cx="118" cy="140" r="11" fill="#141c2b"/><circle cx="305" cy="42" r="11" fill="#141c2b"/><circle cx="262" cy="150" r="6" fill="#e3b341"/><circle class="r2" cx="262" cy="150" r="13" fill="none" stroke="#fff1c9" stroke-width="3"/></g>
+<g class="lab"><line x1="207" y1="244" x2="189" y2="244" stroke="#e3b341" stroke-width="2"/><text x="183" y="248" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#e3b341">L3 · Power</text></g>
+</g>
+<g class="ly1">
+<path d="M215 236 H593.4 L733.4 170 V175 L593.4 241 H215Z" fill="#0f2a1e" stroke="#2c5a43"/>
+<g transform="translate(215,236) matrix(0.88,0,0.7000,-0.3300,0,0)"><rect width="430" height="200" fill="#16362a" fill-opacity=".92" stroke="#3fb9a0" stroke-opacity=".7" stroke-width="1.5"/><rect x="6" y="6" width="418" height="188" rx="4" fill="#3fb9a0" fill-opacity=".45"/><circle cx="118" cy="140" r="11" fill="#141c2b"/><circle cx="262" cy="150" r="11" fill="#141c2b"/><circle cx="305" cy="42" r="6" fill="#3fb9a0"/><circle class="r1" cx="305" cy="42" r="13" fill="none" stroke="#fff1c9" stroke-width="3"/></g>
+<g class="lab"><line x1="207" y1="230" x2="189" y2="230" stroke="#3fb9a0" stroke-width="2"/><text x="183" y="234" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#3fb9a0">L2 · Ground</text></g>
+</g>
+<g class="ly0">
+<path d="M215 222 H593.4 L733.4 156 V161 L593.4 227 H215Z" fill="#0f2a1e" stroke="#2c5a43"/>
+<g transform="translate(215,222) matrix(0.88,0,0.7000,-0.3300,0,0)"><rect width="430" height="200" fill="#16362a" fill-opacity=".92" stroke="#ff7a59" stroke-opacity=".7" stroke-width="1.5"/><rect x="185" y="70" width="64" height="58" rx="3" fill="#2a2f3a" stroke="#ff7a59" stroke-width="2"/><rect x="189" y="62" width="6" height="8" fill="#ff7a59"/><rect x="201" y="62" width="6" height="8" fill="#ff7a59"/><rect x="213" y="62" width="6" height="8" fill="#ff7a59"/><rect x="225" y="62" width="6" height="8" fill="#ff7a59"/><rect x="237" y="62" width="6" height="8" fill="#ff7a59"/><rect x="189" y="128" width="6" height="8" fill="#ff7a59"/><rect x="201" y="128" width="6" height="8" fill="#ff7a59"/><rect x="213" y="128" width="6" height="8" fill="#ff7a59"/><rect x="225" y="128" width="6" height="8" fill="#ff7a59"/><rect x="237" y="128" width="6" height="8" fill="#ff7a59"/><rect x="14" y="40" width="16" height="12" rx="2" fill="#ff7a59"/><rect x="14" y="66" width="16" height="12" rx="2" fill="#ff7a59"/><rect x="14" y="92" width="16" height="12" rx="2" fill="#ff7a59"/><rect x="14" y="118" width="16" height="12" rx="2" fill="#ff7a59"/><rect x="14" y="144" width="16" height="12" rx="2" fill="#ff7a59"/><path d="M30 46 H120 L150 76 H185" fill="none" stroke="#ff7a59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 72 H110 L140 100 H185" fill="none" stroke="#ff7a59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M213 136 V150 H262" fill="none" stroke="#ff7a59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M118 140 H170 L192 118" fill="none" stroke="#ff7a59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M237 62 V42 H305" fill="none" stroke="#ff7a59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M249 100 H330 L370 60 H410" fill="none" stroke="#ff7a59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="118" cy="140" r="6" fill="#ff7a59"/><circle class="r0" cx="118" cy="140" r="13" fill="none" stroke="#fff1c9" stroke-width="3"/><circle cx="305" cy="42" r="6" fill="#ff7a59"/><circle class="r1" cx="305" cy="42" r="13" fill="none" stroke="#fff1c9" stroke-width="3"/><circle cx="262" cy="150" r="6" fill="#ff7a59"/><circle class="r2" cx="262" cy="150" r="13" fill="none" stroke="#fff1c9" stroke-width="3"/></g>
+<g class="lab"><line x1="207" y1="216" x2="189" y2="216" stroke="#ff7a59" stroke-width="2"/><text x="183" y="220" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#ff7a59">L1 · Top signal</text></g>
+</g>
+<rect class="vb" style="animation:vb 10s ease-in-out infinite,g0 10s linear infinite" x="413.8" y="175.8" width="6" height="42" fill="#8a6d4b"/>
+<rect class="vb" style="animation:vb 10s ease-in-out infinite,g1 10s linear infinite" x="509.8" y="208.1" width="6" height="42" fill="#8a6d4b"/>
+<rect class="vb" style="animation:vb 10s ease-in-out infinite,g2 10s linear infinite" x="547.6" y="172.5" width="6" height="42" fill="#8a6d4b"/>
+<text x="770" y="66" class="m" font-size="12" fill="#9aa7b8" letter-spacing="1">STACK-UP · 1.6 mm TYPICAL</text>
+<rect class="row0" x="770" y="80" width="400" height="26" rx="4" fill="#ff7a59" fill-opacity=".18"/>
+<rect x="770" y="80" width="6" height="26" rx="2" fill="#ff7a59"/>
+<text x="786" y="98" class="m" font-size="13" font-weight="700" fill="#ff7a59">L1</text>
+<text x="822" y="98" class="s" font-size="13" fill="#e6edf3">Top copper</text>
+<text x="1162" y="98" text-anchor="end" class="s" font-size="13" fill="#9aa7b8">Signal + components</text>
+<rect x="786" y="112" width="368" height="10" rx="2" fill="#1f3a2c"/>
+<text x="970" y="121" text-anchor="middle" class="s" font-size="9" fill="#7fae94">Prepreg</text>
+<rect class="row1" x="770" y="126" width="400" height="26" rx="4" fill="#3fb9a0" fill-opacity=".18"/>
+<rect x="770" y="126" width="6" height="26" rx="2" fill="#3fb9a0"/>
+<text x="786" y="144" class="m" font-size="13" font-weight="700" fill="#3fb9a0">L2</text>
+<text x="822" y="144" class="s" font-size="13" fill="#e6edf3">Inner copper</text>
+<text x="1162" y="144" text-anchor="end" class="s" font-size="13" fill="#9aa7b8">Ground plane</text>
+<rect x="786" y="158" width="368" height="10" rx="2" fill="#1f3a2c"/>
+<text x="970" y="167" text-anchor="middle" class="s" font-size="9" fill="#7fae94">Core (FR-4)</text>
+<rect class="row2" x="770" y="172" width="400" height="26" rx="4" fill="#e3b341" fill-opacity=".18"/>
+<rect x="770" y="172" width="6" height="26" rx="2" fill="#e3b341"/>
+<text x="786" y="190" class="m" font-size="13" font-weight="700" fill="#e3b341">L3</text>
+<text x="822" y="190" class="s" font-size="13" fill="#e6edf3">Inner copper</text>
+<text x="1162" y="190" text-anchor="end" class="s" font-size="13" fill="#9aa7b8">Power plane · 3V3 / 5V</text>
+<rect x="786" y="204" width="368" height="10" rx="2" fill="#1f3a2c"/>
+<text x="970" y="213" text-anchor="middle" class="s" font-size="9" fill="#7fae94">Prepreg</text>
+<rect class="row3" x="770" y="218" width="400" height="26" rx="4" fill="#58a6ff" fill-opacity=".18"/>
+<rect x="770" y="218" width="6" height="26" rx="2" fill="#58a6ff"/>
+<text x="786" y="236" class="m" font-size="13" font-weight="700" fill="#58a6ff">L4</text>
+<text x="822" y="236" class="s" font-size="13" fill="#e6edf3">Bottom copper</text>
+<text x="1162" y="236" text-anchor="end" class="s" font-size="13" fill="#9aa7b8">Signal routing</text>
+<text x="770" y="266" class="m" font-size="12" fill="#9aa7b8" letter-spacing="1">VIAS</text>
+<rect class="r0" x="770" y="276" width="400" height="24" rx="4" fill="#fff1c9" fill-opacity=".12" stroke="#fff1c9" stroke-opacity=".6"/>
+<circle class="g0" cx="784" cy="288" r="5" fill="#8a6d4b"/>
+<text x="798" y="293" class="s" font-size="13" fill="#e6edf3">Signal via · L1 ↔ L4</text>
+<rect class="r1" x="770" y="304" width="400" height="24" rx="4" fill="#fff1c9" fill-opacity=".12" stroke="#fff1c9" stroke-opacity=".6"/>
+<circle class="g1" cx="784" cy="316" r="5" fill="#8a6d4b"/>
+<text x="798" y="321" class="s" font-size="13" fill="#e6edf3">Ground stitching · L1 ↔ L2</text>
+<rect class="r2" x="770" y="332" width="400" height="24" rx="4" fill="#fff1c9" fill-opacity=".12" stroke="#fff1c9" stroke-opacity=".6"/>
+<circle class="g2" cx="784" cy="344" r="5" fill="#8a6d4b"/>
+<text x="798" y="349" class="s" font-size="13" fill="#e6edf3">Power via · L3 → L1 (5 V to IC)</text>
+<text x="30" y="404" class="s" font-size="12" fill="#9aa7b8">Signals on the outer layers, solid ground and power planes inside for low noise and clean power. The same approach scales to 6–8 layers.</text>
+</svg>
