@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Fardin Pirjade, Embedded Systems, IoT and Robotics Engineer">
-<style>.s{font-family:-apple-system, "Segoe UI", Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}</style>
+<style>.s{font-family:-apple-system, "Segoe UI", Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}.pin{stroke:#c7a27a;stroke-width:3}.pf{animation:pf 4s linear infinite}@keyframes pf{0%,12%{stroke:#ffd8a8;stroke-width:4.5}20%,100%{stroke:#c7a27a;stroke-width:3}}.dot{opacity:0;fill:#ffd8a8}.din{animation:din 4s linear infinite}@keyframes din{0%{opacity:1;transform:translateX(0)}14%{opacity:1;transform:translateX(30px)}15%,100%{opacity:0;transform:translateX(30px)}}.core{animation:core 4s linear infinite}@keyframes core{0%,24%{stroke:#9aa7b8}26%,50%{stroke:#f0883e}56%,100%{stroke:#9aa7b8}}.led{fill:#23402b;animation:led 4s steps(1) infinite}@keyframes led{0%{fill:#23402b}25%{fill:#3fb950}32%{fill:#23402b}38%{fill:#3fb950}45%{fill:#23402b}50%{fill:#3fb950}56%,100%{fill:#23402b}}.name{animation:name 4s linear infinite}@keyframes name{0%,24%{fill:#7cc4ff}28%,50%{fill:#ffffff}56%,100%{fill:#7cc4ff}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
 <rect x="1" y="1" width="1198" height="368" rx="12" fill="#141c2b" stroke="#2e3d58" stroke-width="2"/>
 <path d="M1 13 a12 12 0 0 1 12 -12 H1187 a12 12 0 0 1 12 12 V64 H1Z" fill="#1f3a5f"/>
 <text x="36" y="42" class="s" font-size="25" font-weight="700" fill="#fff" letter-spacing="3">FARDIN PIRJADE</text>
@@ -18,33 +18,45 @@
 <text x="504" y="284" class="s" font-size="30" font-weight="800" fill="#f0883e">5</text>
 <text x="504" y="311" class="s" font-size="15" font-weight="600" fill="#e6edf3">FRC Robots</text>
 <text x="504" y="332" class="s" font-size="13" fill="#9aa7b8">FIRST Robotics Competition</text>
-<rect x="880.0" y="115.0" width="150" height="200" rx="6" fill="#1b2538" stroke="#9aa7b8" stroke-width="2"/>
+<text x="842.0" y="119.0" text-anchor="end" class="m" font-size="10" fill="#9aa7b8" letter-spacing="2">INPUTS ▸</text>
+<text x="1068.0" y="119.0" class="m" font-size="10" fill="#9aa7b8" letter-spacing="2">▸ OUTPUTS</text>
+<rect class="core" x="880.0" y="115.0" width="150" height="200" rx="6" fill="#1b2538" stroke="#9aa7b8" stroke-width="2"/>
 <circle cx="898.0" cy="133.0" r="5" fill="#9aa7b8"/>
-<text x="955" y="203" text-anchor="middle" class="m" font-size="17" font-weight="700" fill="#7cc4ff">FP-2027</text>
+<text class="m name" x="955" y="203" text-anchor="middle" font-size="17" font-weight="700" fill="#7cc4ff">FP-2027</text>
 <text x="955" y="225" text-anchor="middle" class="m" font-size="12" fill="#9aa7b8">EMBEDDED · IoT</text>
 <text x="955" y="242" text-anchor="middle" class="m" font-size="12" fill="#9aa7b8">ROBOTICS</text>
-<line x1="850.0" y1="151.0" x2="880.0" y2="151.0" stroke="#c7a27a" stroke-width="3"/>
+<circle class="led" cx="1012.0" cy="297.0" r="4.5"/>
+<text x="1002.0" y="301.0" text-anchor="end" class="m" font-size="9" fill="#9aa7b8">RUN</text>
+<line class="pin pf" style="animation-delay:0.20s" x1="850.0" y1="151.0" x2="880.0" y2="151.0"/>
+<circle class="dot din" style="animation-delay:0.20s" cx="850.0" cy="151.0" r="3.5"/>
 <text x="890.0" y="155.0" class="m" font-size="10" fill="#9aa7b8">1</text>
 <text x="842.0" y="156.0" text-anchor="end" class="m" font-size="13" fill="#e6edf3">PCB DESIGN</text>
-<line x1="850.0" y1="193.0" x2="880.0" y2="193.0" stroke="#c7a27a" stroke-width="3"/>
+<line class="pin pf" style="animation-delay:0.35s" x1="850.0" y1="193.0" x2="880.0" y2="193.0"/>
+<circle class="dot din" style="animation-delay:0.35s" cx="850.0" cy="193.0" r="3.5"/>
 <text x="890.0" y="197.0" class="m" font-size="10" fill="#9aa7b8">2</text>
 <text x="842.0" y="198.0" text-anchor="end" class="m" font-size="13" fill="#e6edf3">FIRMWARE</text>
-<line x1="850.0" y1="235.0" x2="880.0" y2="235.0" stroke="#c7a27a" stroke-width="3"/>
+<line class="pin pf" style="animation-delay:0.50s" x1="850.0" y1="235.0" x2="880.0" y2="235.0"/>
+<circle class="dot din" style="animation-delay:0.50s" cx="850.0" cy="235.0" r="3.5"/>
 <text x="890.0" y="239.0" class="m" font-size="10" fill="#9aa7b8">3</text>
 <text x="842.0" y="240.0" text-anchor="end" class="m" font-size="13" fill="#e6edf3">SOFTWARE</text>
-<line x1="850.0" y1="277.0" x2="880.0" y2="277.0" stroke="#c7a27a" stroke-width="3"/>
+<line class="pin pf" style="animation-delay:0.65s" x1="850.0" y1="277.0" x2="880.0" y2="277.0"/>
+<circle class="dot din" style="animation-delay:0.65s" cx="850.0" cy="277.0" r="3.5"/>
 <text x="890.0" y="281.0" class="m" font-size="10" fill="#9aa7b8">4</text>
 <text x="842.0" y="282.0" text-anchor="end" class="m" font-size="13" fill="#e6edf3">SENSORS</text>
-<line x1="1030.0" y1="151.0" x2="1060.0" y2="151.0" stroke="#c7a27a" stroke-width="3"/>
+<line class="pin pf" style="animation-delay:2.20s" x1="1030.0" y1="151.0" x2="1060.0" y2="151.0"/>
+<circle class="dot din" style="animation-delay:2.20s" cx="1030.0" cy="151.0" r="3.5"/>
 <text x="1020.0" y="155.0" text-anchor="end" class="m" font-size="10" fill="#9aa7b8">8</text>
 <text x="1068.0" y="156.0" class="m" font-size="13" fill="#e6edf3">MOTORS</text>
-<line x1="1030.0" y1="193.0" x2="1060.0" y2="193.0" stroke="#c7a27a" stroke-width="3"/>
+<line class="pin pf" style="animation-delay:2.35s" x1="1030.0" y1="193.0" x2="1060.0" y2="193.0"/>
+<circle class="dot din" style="animation-delay:2.35s" cx="1030.0" cy="193.0" r="3.5"/>
 <text x="1020.0" y="197.0" text-anchor="end" class="m" font-size="10" fill="#9aa7b8">7</text>
 <text x="1068.0" y="198.0" class="m" font-size="13" fill="#e6edf3">IoT · WIRELESS</text>
-<line x1="1030.0" y1="235.0" x2="1060.0" y2="235.0" stroke="#c7a27a" stroke-width="3"/>
+<line class="pin pf" style="animation-delay:2.50s" x1="1030.0" y1="235.0" x2="1060.0" y2="235.0"/>
+<circle class="dot din" style="animation-delay:2.50s" cx="1030.0" cy="235.0" r="3.5"/>
 <text x="1020.0" y="239.0" text-anchor="end" class="m" font-size="10" fill="#9aa7b8">6</text>
 <text x="1068.0" y="240.0" class="m" font-size="13" fill="#e6edf3">ROBOTICS</text>
-<line x1="1030.0" y1="277.0" x2="1060.0" y2="277.0" stroke="#c7a27a" stroke-width="3"/>
+<line class="pin pf" style="animation-delay:2.65s" x1="1030.0" y1="277.0" x2="1060.0" y2="277.0"/>
+<circle class="dot din" style="animation-delay:2.65s" cx="1030.0" cy="277.0" r="3.5"/>
 <text x="1020.0" y="281.0" text-anchor="end" class="m" font-size="10" fill="#9aa7b8">5</text>
 <text x="1068.0" y="282.0" class="m" font-size="13" fill="#e6edf3">PRODUCT DESIGN</text>
 </svg>

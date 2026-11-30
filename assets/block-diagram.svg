@@ -1,64 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 552" width="1200" height="552" role="img" aria-label="Functional block diagram: sense, process, actuate, comms, software, power">
-<style>.s{font-family:-apple-system, "Segoe UI", Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}</style>
-<rect x="1" y="1" width="1198" height="550" rx="12" fill="#141c2b" stroke="#2e3d58" stroke-width="2"/>
-<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f0883e"/></marker></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 572" width="1200" height="572" role="img" aria-label="Functional block diagram: a closed control loop from sense to process to actuate, with comms, software and power">
+<style>.s{font-family:-apple-system, "Segoe UI", Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}.bf{animation:bf 6s linear infinite}@keyframes bf{0%,5%{fill:#fff3e6}9%,100%{fill:#f0883e}}.bg{animation:bg 6s linear infinite}@keyframes bg{0%,15%{fill:#3a6aa5}20%,100%{fill:#1f3a5f}}.pk{opacity:0;fill:#ffd8a8;animation:pk 6s linear infinite}@keyframes pk{0%{opacity:1;transform:translateX(0)}8.3%{opacity:1;transform:translateX(41px)}9%,100%{opacity:0;transform:translateX(41px)}}.fb{opacity:0;fill:#7cc4ff;animation:fb 6s linear infinite;animation-delay:4.5s}@keyframes fb{0%{opacity:1;transform:translate(995px,84px)}0.7%{transform:translate(995px,62px)}24.3%{transform:translate(205px,62px)}25%{opacity:1;transform:translate(205px,84px)}26%,100%{opacity:0;transform:translate(205px,84px)}}.tk{animation:tk 6s linear infinite}@keyframes tk{0%,6%{fill:#ffd8a8}10%,100%{fill:#e6edf3}}.chg{transform-box:fill-box;transform-origin:left center;animation:chg 6s linear infinite}@keyframes chg{0%{transform:scaleX(0.08);fill:#f0883e}85%{transform:scaleX(1);fill:#3fb950}100%{transform:scaleX(1);fill:#3fb950}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="570" rx="12" fill="#141c2b" stroke="#2e3d58" stroke-width="2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f0883e"/></marker><marker id="arc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7cc4ff"/></marker></defs>
 <text x="30" y="40" class="s" font-size="15" font-weight="700" fill="#7cc4ff" letter-spacing="1">FUNCTIONAL BLOCK DIAGRAM</text>
 <text x="1170" y="40" text-anchor="end" class="s" font-size="13" fill="#9aa7b8">What I design, end to end</text>
-<rect x="30" y="64" width="350" height="290" rx="8" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
-<path d="M30 72 a8 8 0 0 1 8 -8 H372 a8 8 0 0 1 8 8 V100 H30Z" fill="#1f3a5f"/>
-<text x="205.0" y="88" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#fff" letter-spacing="1">SENSE</text>
-<rect x="48" y="119" width="6" height="6" fill="#f0883e"/>
-<text x="64" y="127" class="s" font-size="15" fill="#e6edf3">IMUs &amp; Encoders</text>
-<rect x="48" y="156" width="6" height="6" fill="#f0883e"/>
-<text x="64" y="164" class="s" font-size="15" fill="#e6edf3">Biosignals (EMG)</text>
-<rect x="48" y="193" width="6" height="6" fill="#f0883e"/>
-<text x="64" y="201" class="s" font-size="15" fill="#e6edf3">MEMS Microphones (I²S)</text>
-<rect x="48" y="230" width="6" height="6" fill="#f0883e"/>
-<text x="64" y="238" class="s" font-size="15" fill="#e6edf3">Gas · Dust · CO₂ · VOC</text>
-<rect x="48" y="267" width="6" height="6" fill="#f0883e"/>
-<text x="64" y="275" class="s" font-size="15" fill="#e6edf3">Current · Voltage · Temperature</text>
-<rect x="48" y="304" width="6" height="6" fill="#f0883e"/>
-<text x="64" y="312" class="s" font-size="15" fill="#e6edf3">Cameras (ESP32-CAM)</text>
-<rect x="425" y="64" width="350" height="290" rx="8" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
-<path d="M425 72 a8 8 0 0 1 8 -8 H767 a8 8 0 0 1 8 8 V100 H425Z" fill="#1f3a5f"/>
-<text x="600.0" y="88" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#fff" letter-spacing="1">PROCESS</text>
-<rect x="443" y="119" width="6" height="6" fill="#f0883e"/>
-<text x="459" y="127" class="s" font-size="15" fill="#e6edf3">ESP32 · ESP32-S3 · ESP32-C3</text>
-<rect x="443" y="156" width="6" height="6" fill="#f0883e"/>
-<text x="459" y="164" class="s" font-size="15" fill="#e6edf3">STM32</text>
-<rect x="443" y="193" width="6" height="6" fill="#f0883e"/>
-<text x="459" y="201" class="s" font-size="15" fill="#e6edf3">Arduino</text>
-<rect x="443" y="230" width="6" height="6" fill="#f0883e"/>
-<text x="459" y="238" class="s" font-size="15" fill="#e6edf3">Raspberry Pi</text>
-<rect x="443" y="267" width="6" height="6" fill="#f0883e"/>
-<text x="459" y="275" class="s" font-size="15" fill="#e6edf3">ESP-IDF · FreeRTOS</text>
-<rect x="443" y="304" width="6" height="6" fill="#f0883e"/>
-<text x="459" y="312" class="s" font-size="15" fill="#e6edf3">Python: DSP &amp; Simulation</text>
-<rect x="820" y="64" width="350" height="290" rx="8" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
-<path d="M820 72 a8 8 0 0 1 8 -8 H1162 a8 8 0 0 1 8 8 V100 H820Z" fill="#1f3a5f"/>
-<text x="995.0" y="88" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#fff" letter-spacing="1">ACTUATE / OUTPUT</text>
-<rect x="838" y="119" width="6" height="6" fill="#f0883e"/>
-<text x="854" y="127" class="s" font-size="15" fill="#e6edf3">DC · Stepper · Servo · BLDC Motors</text>
-<rect x="838" y="156" width="6" height="6" fill="#f0883e"/>
-<text x="854" y="164" class="s" font-size="15" fill="#e6edf3">Speed, Position &amp; Torque Control</text>
-<rect x="838" y="193" width="6" height="6" fill="#f0883e"/>
-<text x="854" y="201" class="s" font-size="15" fill="#e6edf3">CAN Motor Controllers</text>
-<rect x="838" y="230" width="6" height="6" fill="#f0883e"/>
-<text x="854" y="238" class="s" font-size="15" fill="#e6edf3">Electrical Stimulation</text>
-<rect x="838" y="267" width="6" height="6" fill="#f0883e"/>
-<text x="854" y="275" class="s" font-size="15" fill="#e6edf3">Addressable RGB LEDs</text>
-<rect x="838" y="304" width="6" height="6" fill="#f0883e"/>
-<text x="854" y="312" class="s" font-size="15" fill="#e6edf3">Displays · Haptics · Buzzers</text>
-<line x1="380" y1="209.0" x2="423" y2="209.0" stroke="#f0883e" stroke-width="2.5" marker-end="url(#ar)"/>
-<line x1="775" y1="209.0" x2="818" y2="209.0" stroke="#f0883e" stroke-width="2.5" marker-end="url(#ar)"/>
-<rect x="30" y="370" width="1140" height="40" rx="6" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
-<text x="48" y="396" class="s" font-size="13" font-weight="700" fill="#7cc4ff" letter-spacing="1">COMMS</text>
-<text x="170" y="396" class="m" font-size="14" fill="#e6edf3">UART · SPI · I²C · I²S · CAN · BLE · Wi-Fi · ESP-NOW · MQTT · HTTP · OTA</text>
-<rect x="30" y="422" width="1140" height="40" rx="6" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
-<text x="48" y="448" class="s" font-size="13" font-weight="700" fill="#7cc4ff" letter-spacing="1">SOFTWARE</text>
-<text x="170" y="448" class="m" font-size="14" fill="#e6edf3">C/C++ · Python · Multi-module Codebases · Data Tools · Dashboards · Git</text>
-<rect x="30" y="474" width="1140" height="40" rx="6" fill="#2a2219" stroke="#2e3d58" stroke-width="1.5"/>
-<text x="48" y="500" class="s" font-size="13" font-weight="700" fill="#7cc4ff" letter-spacing="1">POWER</text>
-<text x="170" y="500" class="m" font-size="14" fill="#e6edf3">Li-ion / LiPo · USB-C Charging · Buck + LDO Rails · Isolation · Protection</text>
-<text x="1170" y="538" text-anchor="end" class="s" font-size="12" fill="#9aa7b8">Design tools: KiCad · EasyEDA · Altium · Onshape · Git · Linux · VS Code</text>
+<path d="M995 84 V62 H205 V82" fill="none" stroke="#7cc4ff" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#arc)"/>
+<rect x="520" y="52" width="160" height="20" rx="4" fill="#141c2b"/>
+<text x="600" y="66" text-anchor="middle" class="s" font-size="12" fill="#7cc4ff">Closed-loop feedback</text>
+<circle class="fb" cx="0" cy="0" r="4.5"/>
+<rect x="30" y="84" width="350" height="290" rx="8" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
+<path  d="M30 92 a8 8 0 0 1 8 -8 H372 a8 8 0 0 1 8 8 V120 H30Z" fill="#1f3a5f"/>
+<text x="205.0" y="108" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#fff" letter-spacing="1">SENSE</text>
+<rect class="bf" style="animation-delay:0.10s" x="48" y="139" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="147" class="s" font-size="15" fill="#e6edf3">IMUs &amp; Encoders</text>
+<rect class="bf" style="animation-delay:0.32s" x="48" y="176" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="184" class="s" font-size="15" fill="#e6edf3">Biosignals (EMG)</text>
+<rect class="bf" style="animation-delay:0.54s" x="48" y="213" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="221" class="s" font-size="15" fill="#e6edf3">MEMS Microphones (I²S)</text>
+<rect class="bf" style="animation-delay:0.76s" x="48" y="250" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="258" class="s" font-size="15" fill="#e6edf3">Gas · Dust · CO₂ · VOC</text>
+<rect class="bf" style="animation-delay:0.98s" x="48" y="287" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="295" class="s" font-size="15" fill="#e6edf3">Current · Voltage · Temperature</text>
+<rect class="bf" style="animation-delay:1.20s" x="48" y="324" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="332" class="s" font-size="15" fill="#e6edf3">Cameras (ESP32-CAM)</text>
+<rect x="425" y="84" width="350" height="290" rx="8" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
+<path class="bg" style="animation-delay:2.0s" d="M425 92 a8 8 0 0 1 8 -8 H767 a8 8 0 0 1 8 8 V120 H425Z" fill="#1f3a5f"/>
+<text x="600.0" y="108" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#fff" letter-spacing="1">PROCESS</text>
+<rect class="bf" style="animation-delay:2.05s" x="443" y="139" width="6" height="6" fill="#f0883e"/>
+<text x="459" y="147" class="s" font-size="15" fill="#e6edf3">ESP32 · ESP32-S3 · ESP32-C3</text>
+<rect class="bf" style="animation-delay:2.17s" x="443" y="176" width="6" height="6" fill="#f0883e"/>
+<text x="459" y="184" class="s" font-size="15" fill="#e6edf3">STM32</text>
+<rect class="bf" style="animation-delay:2.29s" x="443" y="213" width="6" height="6" fill="#f0883e"/>
+<text x="459" y="221" class="s" font-size="15" fill="#e6edf3">Arduino</text>
+<rect class="bf" style="animation-delay:2.41s" x="443" y="250" width="6" height="6" fill="#f0883e"/>
+<text x="459" y="258" class="s" font-size="15" fill="#e6edf3">Raspberry Pi</text>
+<rect class="bf" style="animation-delay:2.53s" x="443" y="287" width="6" height="6" fill="#f0883e"/>
+<text x="459" y="295" class="s" font-size="15" fill="#e6edf3">ESP-IDF · FreeRTOS</text>
+<rect class="bf" style="animation-delay:2.65s" x="443" y="324" width="6" height="6" fill="#f0883e"/>
+<text x="459" y="332" class="s" font-size="15" fill="#e6edf3">Python: DSP &amp; Simulation</text>
+<rect x="820" y="84" width="350" height="290" rx="8" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
+<path class="bg" style="animation-delay:3.5s" d="M820 92 a8 8 0 0 1 8 -8 H1162 a8 8 0 0 1 8 8 V120 H820Z" fill="#1f3a5f"/>
+<text x="995.0" y="108" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#fff" letter-spacing="1">ACTUATE / OUTPUT</text>
+<rect class="bf" style="animation-delay:3.55s" x="838" y="139" width="6" height="6" fill="#f0883e"/>
+<text x="854" y="147" class="s" font-size="15" fill="#e6edf3">DC · Stepper · Servo · BLDC Motors</text>
+<rect class="bf" style="animation-delay:3.67s" x="838" y="176" width="6" height="6" fill="#f0883e"/>
+<text x="854" y="184" class="s" font-size="15" fill="#e6edf3">Speed, Position &amp; Torque Control</text>
+<rect class="bf" style="animation-delay:3.79s" x="838" y="213" width="6" height="6" fill="#f0883e"/>
+<text x="854" y="221" class="s" font-size="15" fill="#e6edf3">CAN Motor Controllers</text>
+<rect class="bf" style="animation-delay:3.91s" x="838" y="250" width="6" height="6" fill="#f0883e"/>
+<text x="854" y="258" class="s" font-size="15" fill="#e6edf3">Electrical Stimulation</text>
+<rect class="bf" style="animation-delay:4.03s" x="838" y="287" width="6" height="6" fill="#f0883e"/>
+<text x="854" y="295" class="s" font-size="15" fill="#e6edf3">Addressable RGB LEDs</text>
+<rect class="bf" style="animation-delay:4.15s" x="838" y="324" width="6" height="6" fill="#f0883e"/>
+<text x="854" y="332" class="s" font-size="15" fill="#e6edf3">Displays · Haptics · Buzzers</text>
+<line x1="380" y1="229.0" x2="423" y2="229.0" stroke="#f0883e" stroke-width="2.5" marker-end="url(#ar)"/>
+<circle class="pk" style="animation-delay:1.5s" cx="380" cy="229.0" r="4.5"/>
+<line x1="775" y1="229.0" x2="818" y2="229.0" stroke="#f0883e" stroke-width="2.5" marker-end="url(#ar)"/>
+<circle class="pk" style="animation-delay:3.0s" cx="775" cy="229.0" r="4.5"/>
+<rect x="30" y="390" width="1140" height="40" rx="6" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
+<text x="48" y="416" class="s" font-size="13" font-weight="700" fill="#7cc4ff" letter-spacing="1">COMMS</text>
+<text class="m tk" style="animation-delay:0.00s" x="170.0" y="416" font-size="14" fill="#e6edf3">UART</text>
+<text class="m" x="212.0" y="416" font-size="14" fill="#9aa7b8">·</text>
+<text class="m tk" style="animation-delay:0.50s" x="228.8" y="416" font-size="14" fill="#e6edf3">SPI</text>
+<text class="m" x="262.4" y="416" font-size="14" fill="#9aa7b8">·</text>
+<text class="m tk" style="animation-delay:1.00s" x="279.2" y="416" font-size="14" fill="#e6edf3">I²C</text>
+<text class="m" x="312.8" y="416" font-size="14" fill="#9aa7b8">·</text>
+<text class="m tk" style="animation-delay:1.50s" x="329.6" y="416" font-size="14" fill="#e6edf3">I²S</text>
+<text class="m" x="363.2" y="416" font-size="14" fill="#9aa7b8">·</text>
+<text class="m tk" style="animation-delay:2.00s" x="380.0" y="416" font-size="14" fill="#e6edf3">CAN</text>
+<text class="m" x="413.6" y="416" font-size="14" fill="#9aa7b8">·</text>
+<text class="m tk" style="animation-delay:2.50s" x="430.4" y="416" font-size="14" fill="#e6edf3">BLE</text>
+<text class="m" x="464.0" y="416" font-size="14" fill="#9aa7b8">·</text>
+<text class="m tk" style="animation-delay:3.00s" x="480.8" y="416" font-size="14" fill="#e6edf3">Wi-Fi</text>
+<text class="m" x="531.2" y="416" font-size="14" fill="#9aa7b8">·</text>
+<text class="m tk" style="animation-delay:3.50s" x="548.0" y="416" font-size="14" fill="#e6edf3">ESP-NOW</text>
+<text class="m" x="615.2" y="416" font-size="14" fill="#9aa7b8">·</text>
+<text class="m tk" style="animation-delay:4.00s" x="632.0" y="416" font-size="14" fill="#e6edf3">MQTT</text>
+<text class="m" x="674.0" y="416" font-size="14" fill="#9aa7b8">·</text>
+<text class="m tk" style="animation-delay:4.50s" x="690.8" y="416" font-size="14" fill="#e6edf3">HTTP</text>
+<text class="m" x="732.8" y="416" font-size="14" fill="#9aa7b8">·</text>
+<text class="m tk" style="animation-delay:5.00s" x="749.6" y="416" font-size="14" fill="#e6edf3">OTA</text>
+<text x="1152" y="416" text-anchor="end" class="s" font-size="11" fill="#9aa7b8">bus activity</text>
+<rect x="30" y="442" width="1140" height="40" rx="6" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
+<text x="48" y="468" class="s" font-size="13" font-weight="700" fill="#7cc4ff" letter-spacing="1">SOFTWARE</text>
+<text class="m" x="170.0" y="468" font-size="14" fill="#e6edf3">C/C++</text>
+<text class="m" x="220.4" y="468" font-size="14" fill="#9aa7b8">·</text>
+<text class="m" x="237.2" y="468" font-size="14" fill="#e6edf3">Python</text>
+<text class="m" x="296.0" y="468" font-size="14" fill="#9aa7b8">·</text>
+<text class="m" x="312.8" y="468" font-size="14" fill="#e6edf3">Multi-module Codebases</text>
+<text class="m" x="506.0" y="468" font-size="14" fill="#9aa7b8">·</text>
+<text class="m" x="522.8" y="468" font-size="14" fill="#e6edf3">Data Tools</text>
+<text class="m" x="615.2" y="468" font-size="14" fill="#9aa7b8">·</text>
+<text class="m" x="632.0" y="468" font-size="14" fill="#e6edf3">Dashboards</text>
+<text class="m" x="724.4" y="468" font-size="14" fill="#9aa7b8">·</text>
+<text class="m" x="741.2" y="468" font-size="14" fill="#e6edf3">Git</text>
+<rect x="30" y="494" width="1140" height="40" rx="6" fill="#2a2219" stroke="#2e3d58" stroke-width="1.5"/>
+<text x="48" y="520" class="s" font-size="13" font-weight="700" fill="#7cc4ff" letter-spacing="1">POWER</text>
+<text class="m" x="170.0" y="520" font-size="14" fill="#e6edf3">Li-ion / LiPo</text>
+<text class="m" x="287.6" y="520" font-size="14" fill="#9aa7b8">·</text>
+<text class="m" x="304.4" y="520" font-size="14" fill="#e6edf3">USB-C Charging</text>
+<text class="m" x="430.4" y="520" font-size="14" fill="#9aa7b8">·</text>
+<text class="m" x="447.2" y="520" font-size="14" fill="#e6edf3">Buck + LDO Rails</text>
+<text class="m" x="590.0" y="520" font-size="14" fill="#9aa7b8">·</text>
+<text class="m" x="606.8" y="520" font-size="14" fill="#e6edf3">Isolation</text>
+<text class="m" x="690.8" y="520" font-size="14" fill="#9aa7b8">·</text>
+<text class="m" x="707.6" y="520" font-size="14" fill="#e6edf3">Protection</text>
+<text x="1088" y="519" text-anchor="end" class="s" font-size="11" fill="#9aa7b8">charging</text>
+<rect x="1098" y="504" width="50" height="20" rx="3" fill="none" stroke="#9aa7b8" stroke-width="1.5"/>
+<rect x="1148" y="510" width="4" height="8" rx="1" fill="#9aa7b8"/>
+<rect class="chg" x="1101" y="507" width="44" height="14" rx="1.5" fill="#f0883e"/>
+<text x="1170" y="558" text-anchor="end" class="s" font-size="12" fill="#9aa7b8">Design tools: KiCad · EasyEDA · Altium · Onshape · Git · Linux · VS Code</text>
 </svg>
