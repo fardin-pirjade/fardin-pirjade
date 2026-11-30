@@ -13,11 +13,11 @@ I'm a product-minded engineer who builds complete systems **end to end, from ide
 
 I've built rehab medical devices, industrial IoT systems, an acoustic camera and competition robots, and I enjoy owning a product from the first sketch to a working prototype. I'm looking for **embedded systems, IoT and robotics** roles.
 
-**Domains:** medical devices · industrial IoT · robotics · environmental sensing
+I've worked across **healthcare, industrial, robotics and consumer products**, and I adapt the design, standards and certifications to what each product needs.
 
 ### 2 · Features
 
-- **Product development:** idea → requirements → prototype → MVP, with enclosure design in Onshape and medical safety standards (IEC 60601) as reference
+- **Product development:** idea → requirements → prototype → MVP, including mechanical and enclosure design, and choosing the right standards and certifications for each product
 - **PCB design:** single-layer to 6–8-layer boards in KiCad, EasyEDA and Altium; schematic, layout, DFM, Gerbers and BOM
 - **Embedded firmware:** Embedded C/C++ on ESP32, STM32, Arduino and Raspberry Pi; bare-metal and FreeRTOS; ESP-IDF
 - **Software:** Python for signal processing, simulation and data tools; large multi-folder firmware projects; IoT dashboards and cloud data logging; Git-based workflows
