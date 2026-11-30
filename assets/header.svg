@@ -6,8 +6,8 @@
 <text x="1164" y="41" text-anchor="end" class="m" font-size="14" fill="#b9cbe4">DATASHEET · REV 2026.11 · MUMBAI, IN</text>
 <text x="36" y="116" class="s" font-size="33" font-weight="800" fill="#e6edf3">Embedded Systems, IoT &amp;</text>
 <text x="36" y="157" class="s" font-size="33" font-weight="800" fill="#e6edf3">Robotics Engineer</text>
-<text x="36" y="192" class="s" font-size="17" fill="#f0883e">End-to-end product development: hardware, firmware and software, idea to MVP</text>
-<text x="36" y="218" class="s" font-size="14" fill="#9aa7b8">Final-year B.E. Electronics &amp; Telecommunication · Mumbai University</text>
+<text x="36" y="192" class="s" font-size="17" fill="#f0883e">End-to-end product development: hardware, firmware and software, from idea to MVP</text>
+<text x="36" y="218" class="s" font-size="14" fill="#9aa7b8">Final-year B.E. Electronics &amp; Telecommunication Engineering · University of Mumbai</text>
 <line x1="36" y1="236" x2="720" y2="236" stroke="#2e3d58" stroke-width="1.5"/>
 <text x="36" y="284" class="s" font-size="30" font-weight="800" fill="#f0883e">3</text>
 <text x="36" y="311" class="s" font-size="15" font-weight="600" fill="#e6edf3">Rehab Medical Devices</text>
@@ -37,7 +37,7 @@
 <text x="842.0" y="282.0" text-anchor="end" class="m" font-size="13" fill="#e6edf3">SENSORS</text>
 <line x1="1030.0" y1="151.0" x2="1060.0" y2="151.0" stroke="#c7a27a" stroke-width="3"/>
 <text x="1020.0" y="155.0" text-anchor="end" class="m" font-size="10" fill="#9aa7b8">8</text>
-<text x="1068.0" y="156.0" class="m" font-size="13" fill="#e6edf3">MOTOR CTRL</text>
+<text x="1068.0" y="156.0" class="m" font-size="13" fill="#e6edf3">MOTORS</text>
 <line x1="1030.0" y1="193.0" x2="1060.0" y2="193.0" stroke="#c7a27a" stroke-width="3"/>
 <text x="1020.0" y="197.0" text-anchor="end" class="m" font-size="10" fill="#9aa7b8">7</text>
 <text x="1068.0" y="198.0" class="m" font-size="13" fill="#e6edf3">IoT · WIRELESS</text>
@@ -46,5 +46,5 @@
 <text x="1068.0" y="240.0" class="m" font-size="13" fill="#e6edf3">ROBOTICS</text>
 <line x1="1030.0" y1="277.0" x2="1060.0" y2="277.0" stroke="#c7a27a" stroke-width="3"/>
 <text x="1020.0" y="281.0" text-anchor="end" class="m" font-size="10" fill="#9aa7b8">5</text>
-<text x="1068.0" y="282.0" class="m" font-size="13" fill="#e6edf3">PRODUCT DEV</text>
+<text x="1068.0" y="282.0" class="m" font-size="13" fill="#e6edf3">PRODUCT DESIGN</text>
 </svg>
