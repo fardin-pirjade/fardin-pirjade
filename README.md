@@ -18,7 +18,7 @@ I've worked across **healthcare, industrial, robotics and consumer products**, a
 ### 2 · Features
 
 - **Product Development:** Idea → requirements → prototype → MVP, including mechanical and enclosure design, and choosing the right standards and certifications for each product
-- **PCB Design:** Single-layer to 6–8-layer boards in KiCad, EasyEDA and Altium, covering schematic, layout, DFM, Gerbers and BOM
+- **PCB Design:** 1- to 4-layer boards in KiCad, EasyEDA and Altium, covering stack-up planning, schematic, layout, DFM, Gerbers and BOM
 - **Embedded Firmware:** Embedded C/C++ on ESP32, STM32, Arduino and Raspberry Pi, both bare-metal and FreeRTOS, with ESP-IDF
 - **Software:** Python for signal processing, simulation and data tools; large multi-module firmware projects; IoT dashboards and cloud data logging; Git-based workflows
 - **Robotics:** Robot electronics and wiring, actuator control, autonomous path planning and vision-based targeting

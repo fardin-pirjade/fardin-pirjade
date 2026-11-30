@@ -63,5 +63,5 @@
 <rect class="r2" x="770" y="332" width="400" height="24" rx="4" fill="#fff1c9" fill-opacity=".12" stroke="#fff1c9" stroke-opacity=".6"/>
 <circle class="g2" cx="784" cy="344" r="5" fill="#8a6d4b"/>
 <text x="798" y="349" class="s" font-size="13" fill="#e6edf3">Power via · L3 → L1 (5 V to IC)</text>
-<text x="30" y="404" class="s" font-size="12" fill="#9aa7b8">Signals on the outer layers, solid ground and power planes inside for low noise and clean power. The same approach scales to 6–8 layers.</text>
+<text x="30" y="404" class="s" font-size="12" fill="#9aa7b8">Signals on the outer layers, solid ground and power planes inside for low noise and clean power. The same principles carry over to 6–8-layer designs.</text>
 </svg>
