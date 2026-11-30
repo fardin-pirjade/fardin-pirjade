@@ -113,4 +113,4 @@ ESP32-based air quality monitor on a custom PCB, with an MQ135 gas sensor and OL
 
 ---
 
-<sub>Rev 2026.11 · B.E. in Electronics &amp; Telecommunication Engineering (E&amp;TC), Atharva College of Engineering, University of Mumbai, 2027</sub>
+<sub>Rev 2026.11 · B.E. in Electronics &amp; Telecommunication Engineering (E&amp;TC), Atharva College of Engineering, University of Mumbai, 2027 · 73 de VU27FP 📻</sub>
