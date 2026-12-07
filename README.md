@@ -42,7 +42,7 @@ Shows where a sound comes from as a heat map on a camera image, for finding air 
 <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Simulation_Validated-0969da?style=flat-square"/>
-<br/><a href="https://github.com/fardin-pirjade/DhawaniCam"><b>Repo →</b></a>
+<br/><a href="https://github.com/fardin-pirjade/DhwaniCam"><b>Repo →</b></a>
 </td>
 <td width="50%" valign="top">
 <h4>⚙️ Smart Predictive Maintenance</h4>
