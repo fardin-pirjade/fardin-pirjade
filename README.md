@@ -67,12 +67,13 @@ Industrial IoT node that tracks motor vibration (MPU6050), temperature (TMP117) 
 </td>
 <td width="50%" valign="top">
 <h4>🌫️ IoT Air Quality Monitor</h4>
-ESP32-based air quality monitor on a custom PCB, with an MQ135 gas sensor and OLED display, designed in KiCad as a compact standalone board.
+Battery-powered ESP8266 (ESP-12E) board with an MQ-135 gas sensor, OLED header, USB-C programming via CH340C and Li-ion charging (TP4056, MT3608 boost).
 <br/><br/>
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
+<img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
 <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white"/>
 <img src="https://img.shields.io/badge/IoT-0f766e?style=flat-square"/>
 <img src="https://img.shields.io/badge/Design_Complete-bf8700?style=flat-square"/>
+<br/><a href="https://github.com/fardin-pirjade/IoT-based-Air-Quality-Monitoring-System"><b>Repo →</b></a>
 </td>
 </tr>
 </table>
