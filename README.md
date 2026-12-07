@@ -51,17 +51,19 @@ Industrial IoT node that tracks motor vibration (MPU6050), temperature (TMP117) 
 <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white"/>
 <img src="https://img.shields.io/badge/IoT-0f766e?style=flat-square"/>
 <img src="https://img.shields.io/badge/Built_%26_Tested-2ea043?style=flat-square"/>
+<br/><a href="https://github.com/fardin-pirjade/Smart-Predictive-Maintenance-System"><b>Repo →</b></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h4>🤖 Robot Control PCB</h4>
-4-layer ESP32-S3 controller with 12 V, 5 V, 3.3 V and servo rails, an IMU, motor driver and servo outputs, dual encoder inputs, UART/I²C expansion and over-current protection, so one board serves different robots.
+<h4>🤖 RoboCore S3: Robot Controller</h4>
+4-layer ESP32-S3 robot controller with a protected 12 V input, split power plane for 12 V, 6.5 V, 5 V and 3.3 V rails, motor driver and 4 polyfused servo outputs, current sensing, IMU, encoders, OLED and I²C/UART expansion.
 <br/><br/>
 <img src="https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
 <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white"/>
 <img src="https://img.shields.io/badge/Motor_Control-555?style=flat-square"/>
 <img src="https://img.shields.io/badge/Design_Complete-bf8700?style=flat-square"/>
+<br/><a href="https://github.com/fardin-pirjade/Robot-Control-PCB"><b>Repo →</b></a>
 </td>
 <td width="50%" valign="top">
 <h4>🌫️ IoT Air Quality Monitor</h4>
