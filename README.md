@@ -42,6 +42,7 @@ Shows where a sound comes from as a heat map on a camera image, for finding air 
 <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Simulation_Validated-0969da?style=flat-square"/>
+<br/><a href="https://github.com/fardin-pirjade/DhawaniCam"><b>Repo →</b></a>
 </td>
 <td width="50%" valign="top">
 <h4>⚙️ Smart Predictive Maintenance</h4>
@@ -96,7 +97,7 @@ Battery-powered ESP8266 (ESP-12E) board with an MQ-135 gas sensor, OLED header, 
 | Role | Organisation | Period |
 |---|---|---|
 | **Technical Lead** | **SOUL3**, a student-led medtech startup incubated at RIIDL, Somaiya Vidyavihar University<br/>Hardware, firmware and product development for 3 rehab medical devices, now working prototypes | Jul 2026 – Present |
-| **Hardware Product Development Intern** | **Vayugna Labs**<br/>**Portable air quality monitor** (planned for launch): took it from concept to working MVP, with a single-board PCB for dust, CO₂ and gas sensors, USB-C battery charging, a layout that keeps circuit heat away from the sensors, and firmware for live readings and alerts.<br/>**Berlin U-Bahn live map display:** designed the PCB and firmware for a wall display that shows real-time train positions on 214 RGB LEDs across 9 lines, using an ESP32-S3 and an open transit API, with a clock, automatic brightness and power limiting to run from USB-C. | Aug 2026 – Present |
+| **Hardware Product Development Intern** | **Vayugna Labs**<br/>**Portable multi-parameter air quality monitor** (open-source hardware): designed a single-PCB ESP32-S3 monitor that tracks 9 parameters (PM1.0 to PM10, NDIR CO₂, VOC, NOx, temperature, humidity) with Sensirion SEN63C and SGP41 sensors, a low-noise 3.3 V supply, a protected 18650 battery with dual USB-C and pogo-pin dock charging, and a ~₹5,000 BOM that rivals ₹18K–₹33K commercial monitors.<br/>**Berlin U-Bahn live map display:** designed the PCB and firmware for a wall display that shows real-time train positions on 214 RGB LEDs across 9 lines, using an ESP32-S3 and an open transit API, with a clock, automatic brightness and power limiting to run from USB-C. | Aug 2026 – Present |
 | **Robotics Educator** (Part-time) | **OLL**<br/>Robotics and AI sessions for 1,500+ students at 10+ Mumbai schools | Aug 2026 – Dec 2026 |
 | **Electronics &amp; Programming Intern, FIRST Robotics Competition (FRC)** | **The Innovation Story**<br/>Contributed to 5 robots for 3 teams, covering wiring harnesses, autonomous path planning and vision setup. Two teams won the Ankara and Başkent Regionals and competed at the World Championship, Houston | Jan 2026 – Apr 2026 |
 | **Robotics Intern, National Robotics League (NRL)** | **The Innovation Story**<br/>Contributed to NRL Season 1 robot development and the competition control system, applying embedded systems and electronics in a professional R&amp;D environment | Sep 2025 – Dec 2025 |
