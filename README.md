@@ -9,24 +9,20 @@
 
 ### 1 · Overview
 
-I'm a product-minded engineer who builds complete systems **end to end, from idea to working MVP**. I cover the full stack of a connected device: circuits and multi-layer PCBs, firmware, motor control and sensing, wireless connectivity, and the software around it, from structured multi-module codebases to data tools, simulations and dashboards.
+I build connected products **end to end, from idea to working MVP**: circuits and multi-layer PCBs, firmware, motors and sensors, wireless links, and the software around them. My work spans rehab medical devices, industrial IoT, an acoustic camera and competition robots.
 
-I've built rehab medical devices, industrial IoT systems, an acoustic camera and competition robots, and I enjoy owning a product from the first sketch to a working prototype. I'm looking for **embedded systems, IoT and robotics** roles.
-
-I've worked across **healthcare, industrial, robotics and consumer products**, and I adapt the design, standards and certifications to what each product needs.
+I'm looking for **embedded systems, IoT and robotics** roles.
 
 ### 2 · Features
 
-- **Product Development:** Idea → requirements → prototype → MVP, including mechanical and enclosure design, and choosing the right standards and certifications for each product
-- **PCB Design:** 1- to 4-layer boards in KiCad, EasyEDA and Altium, covering stack-up planning, schematic, layout, DFM, Gerbers and BOM
-- **Embedded Firmware:** Embedded C/C++ on ESP32, STM32, Arduino and Raspberry Pi, both bare-metal and FreeRTOS, with ESP-IDF
-- **Software:** Python for signal processing, simulation and data tools; large multi-module firmware projects; IoT dashboards and cloud data logging; Git-based workflows
-- **Robotics:** Robot electronics and wiring, actuator control, autonomous path planning and vision-based targeting
-- **Motor Control:** DC, stepper, servo and BLDC motors, with speed, position and torque control, drivers and encoders
-- **Sensing:** IMUs, biosignals, microphones, gas and air quality, current and temperature, with data acquisition and filtering
-- **IoT &amp; Connectivity:** Wi-Fi, BLE, ESP-NOW, MQTT and CAN, with over-the-air (OTA) firmware updates
-- **Power:** Li-ion / LiPo charging, USB-C, buck and LDO rails, protection and isolation
-- **Radio:** Licensed amateur radio operator, General Grade, call sign **VU27FP**
+- **Product Development:** Idea → prototype → MVP, with enclosure design and the right standards for each product
+- **PCB Design:** 1–4 layer boards in KiCad, EasyEDA and Altium, from schematic to Gerbers
+- **Firmware:** Embedded C/C++ on ESP32, STM32, Arduino and Raspberry Pi; bare-metal and FreeRTOS
+- **Software:** Python for DSP, simulation and data tools; IoT dashboards; Git
+- **Robotics &amp; Motors:** DC, stepper, servo and BLDC control; autonomous paths and vision
+- **Sensing &amp; IoT:** IMUs, biosignals, audio, gas, current; Wi-Fi, BLE, ESP-NOW, MQTT, CAN, OTA
+- **Power:** Li-ion charging, USB-C, regulated rails and protection
+- **Radio:** Licensed amateur radio operator, General Grade, **VU27FP**
 
 ### 3 · Functional Block Diagram
 
@@ -97,8 +93,8 @@ ESP32-based air quality monitor on a custom PCB, with an MQ135 gas sensor and OL
 | Role | Organisation | Period |
 |---|---|---|
 | **Technical Lead** | **SOUL3**, a student-led medtech startup incubated at RIIDL, Somaiya Vidyavihar University<br/>Hardware, firmware and product development for 3 rehab medical devices, now working prototypes | Jul 2026 – Present |
-| **Electronics Engineering Intern** | **Vayugna Labs**<br/>Portable air quality monitor (concept to MVP) and a Berlin U-Bahn live map display (214 RGB LEDs, ESP32-S3) | Aug 2026 – Present |
-| **Robotics Educator** (Part-time) | **OLL**<br/>Robotics and AI sessions for 1,500+ students at 10+ Mumbai schools | Aug 2026 – Present |
+| **Hardware Product Development Intern** | **Vayugna Labs**<br/>Portable air quality monitor (concept to MVP) and a Berlin U-Bahn live map display (214 RGB LEDs, ESP32-S3) | Aug 2026 – Present |
+| **Robotics Educator** (Part-time) | **OLL**<br/>Robotics and AI sessions for 1,500+ students at 10+ Mumbai schools | Aug 2026 – Dec 2026 |
 | **Electronics &amp; Programming Intern, FIRST Robotics Competition (FRC)** | **The Innovation Story**<br/>Contributed to 5 robots for 3 teams, covering wiring harnesses, autonomous path planning and vision setup. Two teams won the Ankara and Başkent Regionals and competed at the World Championship, Houston | Jan 2026 – Apr 2026 |
 | **Robotics Intern, National Robotics League (NRL)** | **The Innovation Story**<br/>Contributed to NRL Season 1 robot development and the competition control system, applying embedded systems and electronics in a professional R&amp;D environment | Sep 2025 – Dec 2025 |
 | **Technical Team Member** | **Atharva Satellite Ground Station**<br/>UHF/VHF antennas and seminars on satellite communication and RF | Aug 2024 – Aug 2025 |
